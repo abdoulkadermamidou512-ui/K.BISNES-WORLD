@@ -1,0 +1,6 @@
+{
+  "name": "K.BISNES WORLD",
+  "description": "Un monde de possibilités, une seule application. Plateforme internationale de commerce, intelligence artificielle, services professionnels, formation, réseau social et paiements.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
